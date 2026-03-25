@@ -1,0 +1,65 @@
+{
+    "title": "Frequently Asked Questions",
+    "items": [
+        {
+            "question": "What is OTU?",
+            "answer": "OTU is an AI-powered note-taking app created by OpenTutorials. It helps you easily create notes while AI connects related content and sends you reminders."
+        },
+        {
+            "question": "Can I use it without signing up?",
+            "answer": "Yes, you can start immediately as an anonymous user. However, in anonymous mode, your data is only stored on your device and cannot be accessed from other devices. Logging in saves your data securely to the server and allows access from all your devices."
+        },
+        {
+            "question": "How is my data synchronized?",
+            "answer": "Logged-in users' data is automatically synchronized with the server. You can access the same notes from web, iOS, and Android apps."
+        },
+        {
+            "question": "Can I use it offline?",
+            "answer": "Yes, pages you've accessed once can be viewed offline. Content created offline will automatically sync when you reconnect."
+        },
+        {
+            "question": "What AI features are available?",
+            "answer": "We offer AI chat (answers based on your notes), automatic title generation, AI writing assistance (sentence completion, summarization, tone adjustment, etc.), and image OCR (text extraction)."
+        },
+        {
+            "question": "Are there limits on AI feature usage?",
+            "answer": "AI, OCR, and image upload features have monthly usage limits. When exceeded, these features are temporarily restricted until the next month's reset, but text note features remain available."
+        },
+        {
+            "question": "How do I use the reminder feature?",
+            "answer": "Set a reminder on any note to receive notifications at scheduled times. Recurring reminders are also supported to help you periodically review important content."
+        },
+        {
+            "question": "Can I organize notes with folders?",
+            "answer": "Yes, you can create folders to categorize your notes. A single note can also be added to multiple folders."
+        },
+        {
+            "question": "Can I share my notes with others?",
+            "answer": "When you 'publish' a note, a public link is generated for sharing. Unpublishing deactivates the link."
+        },
+        {
+            "question": "Can I backup or export my data?",
+            "answer": "You can download all your notes in JSON format through the 'Export Data' feature in Settings."
+        },
+        {
+            "question": "How do I delete my account?",
+            "answer": "You can delete your account in the 'Service Withdrawal' menu in Settings. All data is permanently deleted, so please backup if needed beforehand."
+        },
+        {
+            "question": "What login methods are supported?",
+            "answer": "You can log in with Google, GitHub, or Apple accounts."
+        },
+        {
+            "question": "Where can I download the app?",
+            "answer": "Search for 'OTU' on the App Store for iOS or Google Play for Android."
+        },
+        {
+            "question": "Is this open source?",
+            "answer": "Yes, OTU is an open source project. You can view the source code and contribute on GitHub."
+        },
+        {
+            "question": "I found a bug or have a feature suggestion.",
+            "answer": "Please submit bug reports or feature suggestions on GitHub Issues. Your feedback helps make OTU better."
+        }
+    ]
+}
