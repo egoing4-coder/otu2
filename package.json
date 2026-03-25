@@ -94,7 +94,7 @@
         "@vercel/functions": "^2.0.3",
         "ai": "^5.0.89",
         "clipboard-copy": "^4.0.1",
-        "cookie": "^1.0.2",
+        "cookie": "^1.1.1",
         "dayjs": "^1.11.13",
         "debug": "^4.4.0",
         "diff": "^8.0.2",
